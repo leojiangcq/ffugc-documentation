@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Setting up and using GitHub · Craftland</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header><div class="wrap"><a class="brand" href="../index.html"><span aria-hidden="true">◩</span> Craftland</a></div></header>
+  <main class="wrap" id="content">
+    <nav aria-label="Breadcrumb"><ol><li><a href="../index.html">Creator guide</a></li><li><a href="index.html">GitHub Desktop</a></li><li aria-current="page">Setting up and using GitHub</li></ol></nav>
+    <article id="guide">
+      <h1>Setting up and using GitHub</h1>
+      <p class="intro">Save a version of your map online, then open it on another computer.</p>
+      <p class="shortcut">Map already on GitHub? <a href="#download">Jump to downloading it ↓</a></p>
+      <section id="install">
+        <h2><span>01</span> Install GitHub Desktop</h2>
+        <ol>
+          <li><a href="https://desktop.github.com/download/">Download GitHub Desktop</a> for your computer. Run the installer and open the app.</li>
+          <li>On the welcome screen, click <b>Sign in to GitHub.com</b>. Finish in your browser. New here? <a href="https://github.com/signup">Create a free account</a>.
+            <details><summary>Already past the welcome screen on Windows?</summary><p>Open <b>File → Options → Accounts</b>.</p><figure class="screen">
+              <a href="images/windows-sign-in-github.png" aria-label="Open full-size screenshot: Accounts panel in GitHub Desktop for Windows">
+                <img src="images/windows-sign-in-github.png" width="1232" height="1088" loading="lazy" alt="Accounts panel in GitHub Desktop for Windows">
+              </a>
+              <figcaption>Choose the upper blue button under <b>GitHub.com</b>.</figcaption>
+            </figure></details>
+          </li>
+        </ol>
+      </section>
+      <section id="repository">
+        <h2><span>02</span> Create a folder for your map</h2>
+        <ol>
+          <li>In GitHub Desktop’s top menu, choose <b>File → New repository</b>. A repository is a folder with a saved history.
+            <figure class="screen">
+              <a href="images/lets-get-started.png" aria-label="Open full-size screenshot: GitHub Desktop start screen with four choices">
+                <img src="images/lets-get-started.png" width="1434" height="1112" loading="lazy" alt="GitHub Desktop start screen with four choices">
+              </a>
+              <figcaption>On the start screen, the third option, <b>Create a New Repository on your Hard Drive</b>, opens the same form.</figcaption>
+            </figure>
+          </li>
+          <li>Under <b>Name</b>, type <code>island-race</code>. Under <b>Local path</b>, choose <b>Documents</b>. Click <b>Create repository</b>.</li>
+          <li>In the top menu, choose <b>Repository → Show in Explorer</b> (on Mac, <b>Show in Finder</b>). Leave the new <code>island-race</code> folder open.</li>
+        </ol>
+      </section>
+      <section id="ignore">
+        <h2><span>03</span> Add your map and the sample file</h2>
+        <ol>
+          <li>Save and close your map in Craftland Studio. Copy the <b>contents</b> of your original project folder into <code>island-race</code>. Skip any hidden <code>.git</code> folder.</li>
+          <li>Save the sample below inside <code>island-race</code> as <code>.gitignore</code>. It tells Git to skip generated Craftland files and local AI caches.</li>
+        </ol>
+        <a class="button" href="../craftland-gitignore.txt" download=".gitignore">Download Craftland .gitignore ↓</a>
+        <figure class="folder-example"><figcaption>Where the downloaded file goes</figcaption><pre>Documents/
+└── island-race/
+    ├── <b>.gitignore</b>
+    └── <i>your Craftland project files</i></pre></figure>
+        <details><summary>Already have a .gitignore, or see .txt at the end?</summary><p>If a file already exists, open both files in a text editor and paste the sample rules at the end of yours. On Windows, choose <b>View → Show → File name extensions</b> in Explorer, then remove any final <code>.txt</code> from the filename.</p></details>
+      </section>
+      <section id="upload">
+        <h2><span>04</span> Upload your first version</h2>
+        <ol>
+          <li>Back in <b>GitHub Desktop</b>, click <b>Changes</b> at the top of the left sidebar, beside <b>History</b>. In the list below, leave your map files and <code>.gitignore</code> checked. Uncheck any personal files.
+            <figure class="screen">
+              <a href="images/changes-and-history.png" aria-label="Open full-size screenshot: Changes and History tabs below Current Repository in the upper left">
+                <img src="images/changes-and-history.png" width="1478" height="480" loading="lazy" alt="Changes and History tabs below Current Repository in the upper left">
+              </a>
+              <figcaption>Your file list appears under <b>Changes</b>.</figcaption>
+            </figure>
+          </li>
+          <li>At the bottom of that sidebar, type <code>First map</code> in <b>Summary</b>. Click the <b>Commit</b> button just below it to save this version on your computer.
+            <figure class="screen">
+              <a href="images/commit-message.png" aria-label="Open full-size screenshot: Left sidebar with the summary field outlined above the blue commit button">
+                <img src="images/commit-message.png" width="496" height="1164" loading="lazy" alt="Left sidebar with the summary field outlined above the blue commit button">
+              </a>
+              <figcaption>Type <b>First map</b> in the outlined box, then use the blue button below.</figcaption>
+            </figure>
+          </li>
+          <li>In the top bar, click <b>Publish repository</b>. Leave <b>Keep this code private</b> checked, then click <b>Publish repository</b> in the pop-up to upload.
+            <figure class="screen">
+              <a href="images/publish-repository.png" aria-label="Open full-size screenshot: Publish repository highlighted to the right of Current Branch">
+                <img src="images/publish-repository.png" width="1478" height="480" loading="lazy" alt="Publish repository highlighted to the right of Current Branch">
+              </a>
+              <figcaption>Look for the upward arrow beside <b>Publish repository</b>.</figcaption>
+            </figure>
+          </li>
+        </ol>
+        <p class="check"><b>Check your upload.</b> In the top menu, choose <b>Repository → View on GitHub</b>. Your browser should show your map files.</p>
+      </section>
+      <section id="download">
+        <h2><span>05</span> Download a working copy</h2>
+        <ol>
+          <li>On the other computer, sign in to GitHub Desktop. In your browser, open the map’s GitHub page. For a private map, use an account with access.</li>
+          <li>Above the file list, click the green <b>Code</b> button, then <b>Open with GitHub Desktop</b>. Allow your browser to open the app.
+            <figure class="screen">
+              <a href="images/open-with-desktop.png" aria-label="Open full-size screenshot: Code menu open on GitHub with Open with GitHub Desktop highlighted">
+                <img src="images/open-with-desktop.png" width="836" height="766" loading="lazy" alt="Code menu open on GitHub with Open with GitHub Desktop highlighted">
+              </a>
+              <figcaption>Choose the outlined option below the repository address.</figcaption>
+            </figure>
+          </li>
+          <li>In Desktop’s pop-up, choose a new folder under <b>Local path</b> and click <b>Clone</b>. Open the downloaded project in Craftland Studio and test your map.</li>
+        </ol>
+        <details><summary>Just want a ZIP?</summary><p>On the map’s GitHub page, click <b>Code → Download ZIP</b>, then extract it. Use <b>Clone</b> when you want to keep receiving updates.</p></details>
+      </section>
+      <section id="sync">
+        <h2><span>06</span> Save your next change</h2>
+        <ol>
+          <li><b>Before editing:</b> in Desktop’s top bar, click <b>Fetch origin</b>. If it changes to <b>Pull origin</b>, click again to download updates.
+            <figure class="screen">
+              <a href="images/fetch-button.png" aria-label="Open full-size screenshot: Fetch origin highlighted in the top bar">
+                <img src="images/fetch-button.png" width="1614" height="272" loading="lazy" alt="Fetch origin highlighted in the top bar">
+              </a>
+              <figcaption>The circular arrows mark <b>Fetch origin</b>.</figcaption>
+            </figure>
+          </li>
+          <li><b>After editing:</b> save the map in the project folder Desktop tracks. In Desktop’s left sidebar, open <b>Changes</b>, enter a <b>Summary</b>, and click <b>Commit</b> below it.</li>
+          <li>Click <b>Push origin</b> in the top bar to upload. Use <b>History</b> beside <b>Changes</b> to see your saved versions.
+            <figure class="screen">
+              <a href="images/push-to-origin.png" aria-label="Open full-size screenshot: Push origin highlighted with an upward arrow">
+                <img src="images/push-to-origin.png" width="1448" height="208" loading="lazy" alt="Push origin highlighted with an upward arrow">
+              </a>
+              <figcaption>Use <b>Push origin</b> to send the version you just saved.</figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
+      <p class="credit">Screenshots by <a href="https://github.com/github/docs/tree/main/assets/images/help">GitHub Docs</a> · <a href="https://github.com/github/docs/blob/main/LICENSE">CC BY 4.0</a></p>
+    </article>
+  </main>
+</body>
+</html>

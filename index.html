@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creator guide · Craftland</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header><div class="wrap"><a class="brand" href="index.html"><span aria-hidden="true">◩</span> Craftland</a></div></header>
+  <main class="wrap" id="content">
+    <nav aria-label="Breadcrumb"><ol><li aria-current="page">Creator guide</li></ol></nav>
+    <h1>Creator guide</h1>
+    <h2 class="label">Browse topics</h2>
+    <a class="tile" href="github-desktop/index.html"><span><strong>GitHub Desktop</strong><small>Save versions of your Craftland map and share them with your team.</small></span><b aria-hidden="true">→</b></a>
+  </main>
+  <script>
+    // Keep bookmarks from the original single-page guide working.
+    const steps = ['guide', 'install', 'repository', 'ignore', 'upload', 'download', 'sync'];
+    if (steps.includes(location.hash.slice(1))) {
+      location.replace('github-desktop/setting-up-and-using-github.html' + location.hash);
+    }
+  </script>
+</body>
+</html>
+

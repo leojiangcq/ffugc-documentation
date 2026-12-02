@@ -1,0 +1,27 @@
+# Craftland Studio generated language files
+/Temp/UGCLanguage/
+
+# Local AI sessions, temporary worktrees and personal settings
+/.codex/sessions/
+/.codex/archived_sessions/
+/.codex/log/
+/.codex/tmp/
+/.codex/auth.json
+/.codex/history.jsonl
+/.claude/worktrees/
+/.claude/settings.local.json
+/.aider.chat.history.md
+/.aider.input.history
+/.aider.tags.cache*/
+
+# OS and local development caches
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+.pytest_cache/
+
+# Local environment files (keep the shared example)
+.env
+.env.*
+!.env.example
